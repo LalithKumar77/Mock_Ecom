@@ -52,7 +52,9 @@ The application uses default configuration, but you can customize it in `db/db.j
 
 - **MongoDB URI**: Default is `mongodb://127.0.0.1:27017/ecom-store`
 - **Port**: Default is `3000`
-- **JWT Secret**: Configured in `utils/jwtUtils.js`
+- **JWT_SECRET**:test
+- **JWT_REFRESH_SECRET**:testr
+- **PRODUCTION**:false
 
 ### 4. Start MongoDB
 
